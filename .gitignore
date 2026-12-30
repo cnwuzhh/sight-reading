@@ -24,6 +24,9 @@ build/
 work/
 work_*/
 output_pdf_demo/
+output_real_violin_analysis/
+output_real_no5/
+output_real_violin_book/
 output/all_scores.zip
 logs/
 *.log

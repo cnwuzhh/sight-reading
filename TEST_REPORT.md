@@ -20,7 +20,7 @@
 
 ## 二、自动化测试结果（`pytest -v tests/`）
 
-执行总数：**12 项** | 通过：**12 项** | 失败：**0 项** | 耗时：24.62s
+执行总数：**14 项** | 通过：**14 项** | 失败：**0 项** | 耗时：79.89s
 
 | 测试用例 | 类型 | 结果 | 覆盖场景 |
 |---|---|---|---|
@@ -36,12 +36,27 @@
 | `test_synthetic_roundtrip_violin_3_4_f_major` | **合成端到端闭环**（MuseScore→PNG→Audiveris→MusicXML→MuseScore） | PASS | 3/4 拍、1 个降号（F 大调）、8 小节、首小节逐音 `C5, Bb4, A4, Bb4, C5, D5` 与结束音 `F4` 100% 匹配 |
 | `test_low_quality_noise_image_graceful_handling` | 负面端到端测试 | PASS | 纯噪声低质量图安全返回 0 曲目，不崩溃、不编造音符 |
 | `test_cli_doctor_and_validate` | CLI 测试 | PASS | `python -m score_omr doctor` 与 `validate` |
+| `test_real_page_03_no5_moderato_auto_split_and_reference_checks` | **真实样本端到端测试**（`5.jpg`） | PASS | 自动分离顶部 ①~⑩ 弓法示例与下方 No.5 Moderato；1 个降号、3/4 拍、32 小节、无低于 G3 音符、前三小节 `C5, Bb4, A4, Bb4, C5, D5`、尾小节 `F4`+双四分休止符全部实测通过 |
+| `test_real_3page_layout_analysis_detects_systems_and_examples` | **真实样本版面测试**（3 页教材实拍） | PASS | 3 页真实实拍图（含泛黄纸张、倾斜、手写铅笔标注、书页透印）的五线谱系统与示例分离检测 |
 
 ---
 
-## 三、真实公开乐谱端到端运行结果
+## 三、真实乐谱端到端运行结果
 
-> 说明：当前工作区中未提供《小提琴 No.5 Moderato》原始图片，因此未冒充完成该样本测试；改用 Audiveris 官方公开的真实乐谱样本执行完整端到端识别与渲染验证。
+### 真实样本集 A：用户提供的 3 页小提琴教材实拍（`input/real_violin_book/`）
+
+输出目录：`output_real_violin_book/`（使用 `manifest.json` 批量处理 3 页共 4 首正式曲目 + 2 组顶部弓法示例）
+
+| ID | 曲目 | 类型 | 来源页 | 调号 | 拍号 | 小节 | 音符 | 时值通过 | 视觉覆盖率 | 状态 | 实测观察与问题 |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---|---|
+| `005` | `No_005_Moderato` | main | 3 | 1 降号 (F 大调) | 3/4 | 32 | 185 | 32/32 (100%) | 94.5% | **PASS** | 顶部 10 个弓法示例自动分离；32 小节、1 降号、3/4 拍、前三小节 `C5,Bb4,A4,Bb4,C5,D5`、尾小节 `F4`+双休止符、最低音 G3 (MIDI 55)；注：`enhanced` 候选将首小节前 3 音标为 `1/3` 三连音（`original` 候选为 6 个标准八分音符），建议人工复核首小节 |
+| `ex_005` | `No_005_Bowing_Examples_1_to_10` | example | 3 | 1 降号 | 2/4(尾) | 10 | 60 | 1/1 (100%) | 63.6% | **REVIEW** | 成功独立识别 10 个弓法示例小节，未混入正式曲目 |
+| `003` | `No_003_Moderato` | main | 1 | 1 升号 (G 大调) | 2/4 | 21 | 163 | 17/21 (81.0%) | 95.9% | **REVIEW** | 调号(1升)、拍号(2/4)、音域(G3~B5)、首小节十六分音符均正确；因手写笔记/弯曲，4 个小节时值告警进入复核 |
+| `002` | `No_002_Allegro_moderato` | main | 1 | 未检出 | 未检出 | 17 | 113 | 0/0 | 59.8% | **REVIEW** | 顶部纸张严重泛黄+手写铅笔标注+书页弯曲，Audiveris 误判谱号导致八度偏低（MIDI 35~60），系统如实标为 REVIEW 禁止静默放行 |
+| `004` | `No_004_Allegretto` | main | 2 | 1 升号 (G 大调) | 未检出 | 19 | 107 | 0/0 | 65.1% | **REVIEW** | 调号与音域(G3~B5)正确，拍号受顶部弯曲/阴影影响未检出且含 2 处声部重叠，如实标为 REVIEW |
+| `ex_004` | `No_004_Bowing_Examples` | example | 2 | 1 升号 | 2/4 | 2 | 7 | 1/2 (50%) | 54.6% | **REVIEW** | 右侧窄幅弓法示例独立输出，如实标为 REVIEW |
+
+### 真实样本集 B：Audiveris 官方公开乐谱样本（`input/samples/`）
 
 ### 样本 1：`input/samples/allegretto.png`（单页钢琴大谱表）
 - **输出目录**：`output/001_Piece_001/`

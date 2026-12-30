@@ -1,0 +1,87 @@
+{
+  "document_id": "real_violin_book_3pages",
+  "pages": [
+    {
+      "page_number": 1,
+      "file": "page_01_no2_no3.jpg"
+    },
+    {
+      "page_number": 2,
+      "file": "page_02_no4.jpg"
+    },
+    {
+      "page_number": 3,
+      "file": "page_03_no5.jpg"
+    }
+  ],
+  "pieces": [
+    {
+      "piece_id": "002",
+      "title": "No_002_Allegro_moderato",
+      "piece_number": "2.",
+      "tempo": "Allegro moderato",
+      "category": "main",
+      "is_example": false,
+      "start_page": 1,
+      "end_page": 1,
+      "start_system": 1,
+      "end_system": 5
+    },
+    {
+      "piece_id": "003",
+      "title": "No_003_Moderato",
+      "piece_number": "3.",
+      "tempo": "Moderato",
+      "category": "main",
+      "is_example": false,
+      "start_page": 1,
+      "end_page": 1,
+      "start_system": 6,
+      "end_system": 10
+    },
+    {
+      "piece_id": "ex_004",
+      "title": "No_004_Bowing_Examples",
+      "category": "example",
+      "is_example": true,
+      "start_page": 2,
+      "end_page": 2,
+      "start_system": 1,
+      "end_system": 1
+    },
+    {
+      "piece_id": "004",
+      "title": "No_004_Allegretto",
+      "piece_number": "4.",
+      "tempo": "Allegretto",
+      "category": "main",
+      "is_example": false,
+      "start_page": 2,
+      "end_page": 2,
+      "start_system": 2,
+      "end_system": 7
+    },
+    {
+      "piece_id": "ex_005",
+      "title": "No_005_Bowing_Examples_1_to_10",
+      "category": "example",
+      "is_example": true,
+      "start_page": 3,
+      "end_page": 3,
+      "start_system": 1,
+      "end_system": 2
+    },
+    {
+      "piece_id": "005",
+      "title": "No_005_Moderato",
+      "piece_number": "5.",
+      "tempo": "Moderato",
+      "category": "main",
+      "is_example": false,
+      "start_page": 3,
+      "end_page": 3,
+      "start_system": 3,
+      "end_system": 8
+    }
+  ]
+}
