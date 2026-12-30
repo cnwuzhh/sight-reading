@@ -1,0 +1,34 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# Local downloaded tool binaries & runtime artifacts
+.tools/
+work/
+work_*/
+output_pdf_demo/
+output/all_scores.zip
+logs/
+*.log
+
+# Environment
+.env
+.env.local
+.env.*.local

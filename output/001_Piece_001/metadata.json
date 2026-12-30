@@ -1,0 +1,99 @@
+{
+  "piece": {
+    "piece_id": "001",
+    "order_index": 1,
+    "title": "Piece_001",
+    "piece_number": null,
+    "tempo_text": null,
+    "composer": null,
+    "category": "main",
+    "source_pages": [
+      0
+    ],
+    "total_systems": 3,
+    "slices": [
+      {
+        "page_id": "page_0001",
+        "page_index": 0,
+        "system_indices": [
+          0,
+          1,
+          2
+        ],
+        "crop_bbox": [
+          79,
+          248,
+          2520,
+          2018
+        ]
+      }
+    ],
+    "boundary_score": 1.0,
+    "needs_boundary_review": false,
+    "ignored": false,
+    "notes": []
+  },
+  "status": "PASS",
+  "selected_candidate": "enhanced",
+  "candidate_selection_reason": "Selected 'enhanced' (score=0.924): xml_valid; duration_pass=100.00%; measures=17(est=46)",
+  "raw_musicxml_paths": [
+    "/home/node/workspace/sight-reading/work/raw_musicxml/001/enhanced/raw_01_slice_01_page_0001.musicxml"
+  ],
+  "final_musicxml_path": "/home/node/workspace/sight-reading/output/001_Piece_001/001_Piece_001.musicxml",
+  "exported_files": {
+    "musicxml": "/home/node/workspace/sight-reading/output/001_Piece_001/001_Piece_001.musicxml",
+    "original": [
+      "/home/node/workspace/sight-reading/output/001_Piece_001/original/source_region_01.png"
+    ],
+    "mxl": "/home/node/workspace/sight-reading/output/001_Piece_001/001_Piece_001.mxl",
+    "mscz": "/home/node/workspace/sight-reading/output/001_Piece_001/001_Piece_001.mscz",
+    "pdf": "/home/node/workspace/sight-reading/output/001_Piece_001/001_Piece_001.pdf",
+    "png": [
+      "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png"
+    ],
+    "midi": "/home/node/workspace/sight-reading/output/001_Piece_001/001_Piece_001.mid",
+    "comparison": {
+      "annotated_sources": [
+        "/home/node/workspace/sight-reading/output/001_Piece_001/comparison/annotated_source_01.png"
+      ],
+      "side_by_side": "/home/node/workspace/sight-reading/output/001_Piece_001/comparison/side_by_side.png",
+      "suspect_measures": []
+    }
+  },
+  "musescore_report": {
+    "available": true,
+    "success": true,
+    "executable": "/home/node/workspace/sight-reading/.tools/musescore/squashfs-root/AppRun",
+    "version": "MuseScore4 4.7.8",
+    "generated_files": {
+      "mscz": "/home/node/workspace/sight-reading/output/001_Piece_001/001_Piece_001.mscz",
+      "pdf": "/home/node/workspace/sight-reading/output/001_Piece_001/001_Piece_001.pdf",
+      "png": [
+        "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png"
+      ],
+      "midi": "/home/node/workspace/sight-reading/output/001_Piece_001/001_Piece_001.mid"
+    },
+    "cross_validation": {
+      "reexport_ok": true,
+      "before": {
+        "parts": 1,
+        "staves": 2,
+        "voices": 3,
+        "measures": 17,
+        "notes": 145
+      },
+      "after": {
+        "parts": 1,
+        "staves": 2,
+        "voices": 3,
+        "measures": 17,
+        "notes": 145
+      },
+      "adjustments": []
+    },
+    "warnings": [],
+    "errors": [],
+    "duration_sec": 4.89
+  },
+  "errors": []
+}

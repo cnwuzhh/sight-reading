@@ -1,0 +1,66 @@
+{
+  "document_id": "doc_c83c7ce6bf81",
+  "pages": [
+    {
+      "page_number": 1,
+      "page_id": "page_0001",
+      "file": "/home/node/workspace/sight-reading/input/samples/allegretto.png",
+      "filename": "allegretto.png",
+      "classification": "score",
+      "system_count": 3
+    }
+  ],
+  "pieces": [
+    {
+      "piece_id": "001",
+      "title": "Piece_001",
+      "piece_number": null,
+      "tempo": null,
+      "category": "main",
+      "is_example": false,
+      "ignore": false,
+      "start_page": 1,
+      "end_page": 1,
+      "start_system": 1,
+      "end_system": 3,
+      "needs_boundary_review": false,
+      "boundary_score": 1.0
+    }
+  ],
+  "boundary_decisions": [
+    {
+      "boundary_id": "bnd_0001",
+      "before_page_id": "page_0001",
+      "before_system_id": "page_0001_sys_01",
+      "after_page_id": "page_0001",
+      "after_system_id": "page_0001_sys_02",
+      "is_cross_page": false,
+      "split_evidence": [],
+      "continue_evidence": [
+        "previous_system_no_final_barline",
+        "consistent_staff_count:2",
+        "uniform_system_spacing:0.96"
+      ],
+      "heuristic_score": 0.0,
+      "decision": "continue",
+      "needs_human_confirmation": false
+    },
+    {
+      "boundary_id": "bnd_0002",
+      "before_page_id": "page_0001",
+      "before_system_id": "page_0001_sys_02",
+      "after_page_id": "page_0001",
+      "after_system_id": "page_0001_sys_03",
+      "is_cross_page": false,
+      "split_evidence": [],
+      "continue_evidence": [
+        "previous_system_no_final_barline",
+        "consistent_staff_count:2",
+        "uniform_system_spacing:1.04"
+      ],
+      "heuristic_score": 0.0,
+      "decision": "continue",
+      "needs_human_confirmation": false
+    }
+  ]
+}

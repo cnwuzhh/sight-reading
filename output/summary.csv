@@ -1,0 +1,2 @@
+piece_id,title,category,status,pages,parts,staves,voices,measures,notes,duration_pass_ratio,visual_coverage_ratio,auto_fixes,output_dir
+001,Piece_001,main,PASS,1,1,2,3,17,145,1.0,0.9512,0,/home/node/workspace/sight-reading/output/001_Piece_001

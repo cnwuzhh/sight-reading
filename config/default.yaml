@@ -1,0 +1,98 @@
+engine:
+  audiveris_path: auto
+  musescore_path: auto
+  java_path: auto
+  tesseract_path: auto
+  timeout_seconds: 600
+  jvm_max_heap_mb: 2048
+
+input:
+  natural_sort: true
+  preserve_originals: true
+  detect_duplicates: true
+  duplicate_hamming_threshold: 4
+  pdf_dpi: 400
+  supported_extensions:
+    - .jpg
+    - .jpeg
+    - .png
+    - .tif
+    - .tiff
+    - .bmp
+    - .webp
+    - .pdf
+
+preprocessing:
+  enabled: true
+  deskew: true
+  deskew_max_angle: 12.0
+  dewarp: auto
+  perspective_correction: auto
+  remove_yellow_background: true
+  suppress_bleedthrough: auto
+  adaptive_threshold: true
+  preserve_small_symbols: true
+  min_recommended_staff_space_px: 8.0
+
+segmentation:
+  auto_split: true
+  merge_cross_page: true
+  detect_titles: true
+  detect_piece_numbers: true
+  detect_examples: true
+  examples_mode: separate
+  split_movements: false
+  split_variations: false
+  review_ambiguous_boundaries: true
+  high_confidence_threshold: 0.72
+  medium_confidence_threshold: 0.42
+  system_padding_staff_spaces: 2.5
+
+recognition:
+  engine: audiveris
+  polyphony: auto
+  multi_staff: true
+  multi_instrument: true
+  preserve_layout: true
+  preserve_raw_omr: true
+  candidate_count: 3
+  retry_low_quality: true
+
+validation:
+  xml_schema: true
+  measure_duration: true
+  pitch_range: true
+  voice_timeline: true
+  staff_alignment: true
+  cross_page: true
+  visual_comparison: true
+  mark_uncertain: true
+  auto_fix: safe_only
+  require_review_for_uncertain: true
+  pass_min_duration_ratio: 0.90
+  pass_min_visual_coverage: 0.70
+
+export:
+  musicxml: true
+  mxl: true
+  mscz: true
+  pdf: true
+  png: true
+  midi: true
+  audio: false
+  individual_parts: true
+  comparison_images: true
+  html_report: true
+  json_report: true
+  csv_summary: true
+  zip: true
+
+performance:
+  workers: 2
+  cache: true
+  resume: true
+  max_retries: 2
+
+privacy:
+  local_only: true
+  allow_external_api: false

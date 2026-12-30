@@ -1,0 +1,45 @@
+{
+  "total_pieces": 1,
+  "status_counts": {
+    "PASS": 1,
+    "REVIEW": 0,
+    "FAIL": 0,
+    "BLOCKED": 0
+  },
+  "environment": {
+    "os": "Linux-6.8.0-155-generic-x86_64-with-glibc2.36",
+    "python_version": "3.11.2",
+    "audiveris": {
+      "name": "audiveris",
+      "found": true,
+      "path": "/home/node/workspace/sight-reading/.tools/audiveris/opt/audiveris/bin/Audiveris",
+      "version": "5.11.0",
+      "notes": []
+    },
+    "musescore": {
+      "name": "musescore",
+      "found": true,
+      "path": "/home/node/workspace/sight-reading/.tools/musescore/squashfs-root/AppRun",
+      "version": "MuseScore4 4.7.8",
+      "notes": []
+    }
+  },
+  "pieces": [
+    {
+      "piece_id": "001",
+      "title": "Piece_001",
+      "category": "main",
+      "status": "PASS",
+      "pages": "1",
+      "parts": 1,
+      "staves": 2,
+      "voices": 3,
+      "measures": 17,
+      "notes": 145,
+      "duration_pass_ratio": 1.0,
+      "visual_coverage_ratio": 0.9512,
+      "auto_fixes": 0,
+      "output_dir": "/home/node/workspace/sight-reading/output/001_Piece_001"
+    }
+  ]
+}

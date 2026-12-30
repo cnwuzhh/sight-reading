@@ -1,0 +1,23 @@
+# Core image & PDF processing
+opencv-python-headless>=4.8
+Pillow>=10.0
+numpy>=1.24
+scipy>=1.11
+PyMuPDF>=1.23
+
+# MusicXML & music theory analysis
+lxml>=4.9
+music21>=9.1
+
+# Configuration
+PyYAML>=6.0
+
+# Local review web UI
+fastapi>=0.110
+uvicorn>=0.27
+python-multipart>=0.0.9
+jinja2>=3.1
+
+# Testing
+pytest>=8.0
+httpx>=0.27

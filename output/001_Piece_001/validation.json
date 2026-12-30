@@ -1,0 +1,995 @@
+{
+  "score_validation": {
+    "xml_valid": true,
+    "music21_parse_ok": true,
+    "music21_error": null,
+    "summary": {
+      "source_path": "/home/node/workspace/sight-reading/output/001_Piece_001/001_Piece_001.musicxml",
+      "root_tag": "score-partwise",
+      "musicxml_version": "4.0.3",
+      "title": null,
+      "part_count": 1,
+      "total_staves": 2,
+      "total_voices": 3,
+      "measure_count": 17,
+      "note_count": 145,
+      "chord_count": 1,
+      "rest_count": 9,
+      "min_midi_pitch": 52,
+      "max_midi_pitch": 83,
+      "key_signatures": [
+        {
+          "fifths": 2,
+          "mode": null,
+          "measure": "1",
+          "part": "P1"
+        }
+      ],
+      "time_signatures": [
+        {
+          "beats": 2,
+          "beat_type": 4,
+          "measure": "1",
+          "part": "P1"
+        }
+      ],
+      "part_groups": [],
+      "parts": [
+        {
+          "part_id": "P1",
+          "part_name": "Piano",
+          "instrument_name": "Acoustic Grand Piano",
+          "staves_count": 2,
+          "transpose_chromatic": 0,
+          "transpose_diatonic": 0,
+          "measure_count": 17,
+          "voices": [
+            "1",
+            "5",
+            "6"
+          ]
+        }
+      ],
+      "parse_errors": []
+    },
+    "metrics": {
+      "structure_valid": true,
+      "checked_measures": 17,
+      "passed_measures": 17,
+      "pickup_measures": 0,
+      "measure_duration_pass_ratio": 1.0,
+      "voice_overlap_count": 0,
+      "voice_gap_count": 0,
+      "pitch_range_warnings": 0,
+      "notated_duration_mismatches": 0,
+      "heuristic_quality_score": 1.0,
+      "note_on_metrics": "Heuristic quality score is NOT ground-truth note accuracy."
+    },
+    "voice_analysis": {
+      "parts": [
+        {
+          "part_id": "P1",
+          "part_name": "Piano",
+          "staves_count": 2,
+          "voice_count": 3,
+          "voices": [
+            {
+              "part_id": "P1",
+              "voice_id": "1",
+              "staves": [
+                1
+              ],
+              "event_count": 58,
+              "total_duration": "32",
+              "overlaps": [],
+              "gaps": []
+            },
+            {
+              "part_id": "P1",
+              "voice_id": "5",
+              "staves": [
+                2
+              ],
+              "event_count": 85,
+              "total_duration": "34",
+              "overlaps": [],
+              "gaps": []
+            },
+            {
+              "part_id": "P1",
+              "voice_id": "6",
+              "staves": [
+                2
+              ],
+              "event_count": 11,
+              "total_duration": "7",
+              "overlaps": [],
+              "gaps": []
+            }
+          ]
+        }
+      ],
+      "total_overlaps": 0,
+      "total_gaps": 0,
+      "cross_staff_voices": [],
+      "is_polyphonic": true
+    },
+    "issues": {
+      "parse_errors": [],
+      "structure_issues": [],
+      "duration_issues": [],
+      "notated_mismatch_issues": [],
+      "pitch_issues": [],
+      "symbol_notes": []
+    },
+    "candidate_selection": {
+      "selected": "enhanced",
+      "selection_reason": "Selected 'enhanced' (score=0.924): xml_valid; duration_pass=100.00%; measures=17(est=46)",
+      "multi_candidate_agreement": 1.0,
+      "agreement_note": "Agreement across preprocessing candidates indicates consistency, not proven accuracy.",
+      "candidates": [
+        {
+          "candidate_name": "enhanced",
+          "musicxml_path": "/home/node/workspace/sight-reading/work/raw_musicxml/001/enhanced/raw_01_slice_01_page_0001.musicxml",
+          "selection_score": 0.9243,
+          "rationale": "xml_valid; duration_pass=100.00%; measures=17(est=46)",
+          "audiveris_warnings": 2,
+          "xml_valid": true,
+          "measure_count": 17,
+          "note_count": 145,
+          "duration_pass_ratio": 1.0,
+          "voice_overlaps": 0
+        }
+      ]
+    }
+  },
+  "visual_validation": {
+    "executed": true,
+    "visual_coverage_ratio": 0.9512,
+    "source_systems": 3,
+    "rendered_systems": 3,
+    "source_staves": 6,
+    "rendered_staves": 6,
+    "source_estimated_measures": 39,
+    "rendered_estimated_measures": 41,
+    "xml_measures": 17,
+    "consistent_count": 39,
+    "uncertain_count": 0,
+    "conflict_count": 0,
+    "unverified_count": 2,
+    "measure_statuses": [
+      {
+        "measure_number": "1",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.961,
+        "source_bbox": [
+          328,
+          415,
+          477,
+          746
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          1303,
+          2077,
+          2010,
+          3295
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 1: aligned visual profile consistent (sim=0.96)."
+      },
+      {
+        "measure_number": "2",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.983,
+        "source_bbox": [
+          477,
+          415,
+          795,
+          746
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          2010,
+          2077,
+          3452,
+          3295
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 2: aligned visual profile consistent (sim=0.98)."
+      },
+      {
+        "measure_number": "3",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.975,
+        "source_bbox": [
+          795,
+          415,
+          1073,
+          746
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          3452,
+          2077,
+          4554,
+          3295
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 3: aligned visual profile consistent (sim=0.98)."
+      },
+      {
+        "measure_number": "4",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.979,
+        "source_bbox": [
+          1073,
+          415,
+          1360,
+          746
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          4554,
+          2077,
+          5797,
+          3295
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 4: aligned visual profile consistent (sim=0.98)."
+      },
+      {
+        "measure_number": "5",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.987,
+        "source_bbox": [
+          1360,
+          415,
+          1695,
+          746
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          5797,
+          2077,
+          7275,
+          3295
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 5: aligned visual profile consistent (sim=0.99)."
+      },
+      {
+        "measure_number": "6",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.985,
+        "source_bbox": [
+          1695,
+          415,
+          1892,
+          746
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          7275,
+          2077,
+          8142,
+          3295
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 6: aligned visual profile consistent (sim=0.99)."
+      },
+      {
+        "measure_number": "7",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.979,
+        "source_bbox": [
+          1892,
+          415,
+          1967,
+          746
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          8142,
+          2077,
+          8516,
+          3295
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 7: aligned visual profile consistent (sim=0.98)."
+      },
+      {
+        "measure_number": "8",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.965,
+        "source_bbox": [
+          1967,
+          415,
+          2072,
+          746
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          8516,
+          2077,
+          8994,
+          3295
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 8: aligned visual profile consistent (sim=0.97)."
+      },
+      {
+        "measure_number": "9",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.991,
+        "source_bbox": [
+          2072,
+          415,
+          2438,
+          746
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          8994,
+          2077,
+          10744,
+          3295
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 9: aligned visual profile consistent (sim=0.99)."
+      },
+      {
+        "measure_number": "10",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.98,
+        "source_bbox": [
+          207,
+          1002,
+          371,
+          1313
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          1303,
+          4839,
+          2046,
+          6057
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 10: aligned visual profile consistent (sim=0.98)."
+      },
+      {
+        "measure_number": "11",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.973,
+        "source_bbox": [
+          371,
+          1002,
+          568,
+          1313
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          2046,
+          4839,
+          2890,
+          6057
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 11: aligned visual profile consistent (sim=0.97)."
+      },
+      {
+        "measure_number": "12",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.987,
+        "source_bbox": [
+          568,
+          1002,
+          775,
+          1313
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          2890,
+          4839,
+          3762,
+          6057
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 12: aligned visual profile consistent (sim=0.99)."
+      },
+      {
+        "measure_number": "13",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.98,
+        "source_bbox": [
+          775,
+          1002,
+          938,
+          1313
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          3762,
+          4839,
+          4399,
+          6057
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 13: aligned visual profile consistent (sim=0.98)."
+      },
+      {
+        "measure_number": "14",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.997,
+        "source_bbox": [
+          938,
+          1002,
+          1184,
+          1313
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          4399,
+          4839,
+          5461,
+          6057
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 14: aligned visual profile consistent (sim=1.00)."
+      },
+      {
+        "measure_number": "15",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.95,
+        "source_bbox": [
+          1184,
+          1002,
+          1281,
+          1313
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          5461,
+          4839,
+          5818,
+          6057
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 15: aligned visual profile consistent (sim=0.95)."
+      },
+      {
+        "measure_number": "16",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.983,
+        "source_bbox": [
+          1281,
+          1002,
+          1588,
+          1313
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          5818,
+          4839,
+          7093,
+          6057
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 16: aligned visual profile consistent (sim=0.98)."
+      },
+      {
+        "measure_number": "17",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.909,
+        "source_bbox": [
+          1588,
+          1002,
+          1901,
+          1313
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          7093,
+          4839,
+          7950,
+          6057
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 17: aligned visual profile consistent (sim=0.91)."
+      },
+      {
+        "measure_number": "18",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.946,
+        "source_bbox": [
+          1901,
+          1002,
+          2017,
+          1313
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          7950,
+          4839,
+          8372,
+          6057
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 18: aligned visual profile consistent (sim=0.95)."
+      },
+      {
+        "measure_number": "19",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.883,
+        "source_bbox": [
+          2017,
+          1002,
+          2254,
+          1313
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          8372,
+          4839,
+          8850,
+          6057
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 19: aligned visual profile consistent (sim=0.88)."
+      },
+      {
+        "measure_number": "20",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.967,
+        "source_bbox": [
+          2254,
+          1002,
+          2342,
+          1313
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          8850,
+          4839,
+          9633,
+          6057
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 20: aligned visual profile consistent (sim=0.97)."
+      },
+      {
+        "measure_number": "21",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.959,
+        "source_bbox": [
+          2342,
+          1002,
+          2444,
+          1313
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          9633,
+          4839,
+          9841,
+          6057
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 21: aligned visual profile consistent (sim=0.96)."
+      },
+      {
+        "measure_number": "22",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.912,
+        "source_bbox": [
+          211,
+          1589,
+          377,
+          1922
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          9841,
+          4839,
+          10263,
+          6057
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 22: aligned visual profile consistent (sim=0.91)."
+      },
+      {
+        "measure_number": "23",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.952,
+        "source_bbox": [
+          377,
+          1589,
+          448,
+          1922
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          10263,
+          4839,
+          10744,
+          6057
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 23: aligned visual profile consistent (sim=0.95)."
+      },
+      {
+        "measure_number": "24",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.905,
+        "source_bbox": [
+          448,
+          1589,
+          495,
+          1922
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          1303,
+          7602,
+          2058,
+          8820
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 24: aligned visual profile consistent (sim=0.91)."
+      },
+      {
+        "measure_number": "25",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.93,
+        "source_bbox": [
+          495,
+          1589,
+          550,
+          1922
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          2058,
+          7602,
+          2372,
+          8820
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 25: aligned visual profile consistent (sim=0.93)."
+      },
+      {
+        "measure_number": "26",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.981,
+        "source_bbox": [
+          550,
+          1589,
+          614,
+          1922
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          2372,
+          7602,
+          2582,
+          8820
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 26: aligned visual profile consistent (sim=0.98)."
+      },
+      {
+        "measure_number": "27",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.955,
+        "source_bbox": [
+          614,
+          1589,
+          696,
+          1922
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          2582,
+          7602,
+          2807,
+          8820
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 27: aligned visual profile consistent (sim=0.95)."
+      },
+      {
+        "measure_number": "28",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.901,
+        "source_bbox": [
+          696,
+          1589,
+          907,
+          1922
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          2807,
+          7602,
+          3122,
+          8820
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 28: aligned visual profile consistent (sim=0.90)."
+      },
+      {
+        "measure_number": "29",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.926,
+        "source_bbox": [
+          907,
+          1589,
+          1058,
+          1922
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          3122,
+          7602,
+          3570,
+          8820
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 29: aligned visual profile consistent (sim=0.93)."
+      },
+      {
+        "measure_number": "30",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.857,
+        "source_bbox": [
+          1058,
+          1589,
+          1170,
+          1922
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          3570,
+          7602,
+          4421,
+          8820
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 30: aligned visual profile consistent (sim=0.86)."
+      },
+      {
+        "measure_number": "31",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.902,
+        "source_bbox": [
+          1170,
+          1589,
+          1239,
+          1922
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          4421,
+          7602,
+          5054,
+          8820
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 31: aligned visual profile consistent (sim=0.90)."
+      },
+      {
+        "measure_number": "32",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.93,
+        "source_bbox": [
+          1239,
+          1589,
+          1310,
+          1922
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          5054,
+          7602,
+          5486,
+          8820
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 32: aligned visual profile consistent (sim=0.93)."
+      },
+      {
+        "measure_number": "33",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.991,
+        "source_bbox": [
+          1310,
+          1589,
+          1397,
+          1922
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          5486,
+          7602,
+          5799,
+          8820
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 33: aligned visual profile consistent (sim=0.99)."
+      },
+      {
+        "measure_number": "34",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.949,
+        "source_bbox": [
+          1397,
+          1589,
+          1594,
+          1922
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          5799,
+          7602,
+          6115,
+          8820
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 34: aligned visual profile consistent (sim=0.95)."
+      },
+      {
+        "measure_number": "35",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.809,
+        "source_bbox": [
+          1594,
+          1589,
+          1753,
+          1922
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          6115,
+          7602,
+          6432,
+          8820
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 35: aligned visual profile consistent (sim=0.81)."
+      },
+      {
+        "measure_number": "36",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.931,
+        "source_bbox": [
+          1753,
+          1589,
+          1864,
+          1922
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          6432,
+          7602,
+          7283,
+          8820
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 36: aligned visual profile consistent (sim=0.93)."
+      },
+      {
+        "measure_number": "37",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.936,
+        "source_bbox": [
+          1864,
+          1589,
+          1935,
+          1922
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          7283,
+          7602,
+          7915,
+          8820
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 37: aligned visual profile consistent (sim=0.94)."
+      },
+      {
+        "measure_number": "38",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.888,
+        "source_bbox": [
+          1935,
+          1589,
+          2138,
+          1922
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          7915,
+          7602,
+          8347,
+          8820
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 38: aligned visual profile consistent (sim=0.89)."
+      },
+      {
+        "measure_number": "39",
+        "status": "consistent",
+        "color": "green",
+        "profile_similarity": 0.937,
+        "source_bbox": [
+          2138,
+          1589,
+          2439,
+          1922
+        ],
+        "source_image": "/home/node/workspace/sight-reading/work/segments/001/enhanced/slice_01_page_0001.png",
+        "rendered_bbox": [
+          8347,
+          7602,
+          8767,
+          8820
+        ],
+        "rendered_image": "/home/node/workspace/sight-reading/output/001_Piece_001/images/001_Piece_001-1.png",
+        "reason": "Measure 39: aligned visual profile consistent (sim=0.94)."
+      },
+      {
+        "measure_number": "40",
+        "status": "unverified",
+        "color": "gray",
+        "reason": "Measure count mismatch between source layout and rendered output."
+      },
+      {
+        "measure_number": "41",
+        "status": "unverified",
+        "color": "gray",
+        "reason": "Measure count mismatch between source layout and rendered output."
+      }
+    ],
+    "discrepancies": []
+  }
+}

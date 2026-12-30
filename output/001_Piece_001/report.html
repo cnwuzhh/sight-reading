@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<title>Piece_001 - Score OMR Report</title>
+<style>
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 24px; color: #222; }
+.badge { display:inline-block; padding:4px 10px; border-radius:4px; color:#fff; font-weight:600; background:#2e7d32; }
+.grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap:12px; margin:16px 0; }
+.card { border:1px solid #ddd; border-radius:6px; padding:12px; background:#fafafa; }
+.tbl { border-collapse:collapse; width:100%; margin-top:12px; font-size:13px; }
+.tbl th, .tbl td { border:1px solid #ddd; padding:6px 8px; text-align:left; }
+.tbl th { background:#f0f0f0; }
+.note { color:#555; font-size:13px; }
+</style>
+</head>
+<body>
+<h1>Piece_001 <span class="badge">PASS</span></h1>
+<p class="note">Piece ID: 001 | Category: main | Source pages (1-based): [1]</p>
+<p class="note">Note: PASS indicates defined automated checks passed; heuristic scores are NOT ground-truth note accuracy.</p>
+<div class="grid">
+  <div class="card"><b>Parts / Instruments</b><br/>1</div>
+  <div class="card"><b>Staves / Voices</b><br/>2 / 3</div>
+  <div class="card"><b>Measures</b><br/>17 (duration pass: 17/17)</div>
+  <div class="card"><b>Notes / Chords / Rests</b><br/>145 / 1 / 9</div>
+  <div class="card"><b>Visual Check Coverage</b><br/>95.1%</div>
+  <div class="card"><b>Auto Fixes (Class A)</b><br/>0</div>
+</div>
+<h2>Candidate Selection</h2>
+<p>Selected &#x27;enhanced&#x27; (score=0.924): xml_valid; duration_pass=100.00%; measures=17(est=46)</p>
+<h2>Validation &amp; Review Findings</h2>
+<p>No rule validation issues recorded.</p>
+<h2>Original vs Rendered Comparison</h2><img src='comparison/side_by_side.png' style='max-width:100%;border:1px solid #ccc;'/>
+</body>
+</html>
